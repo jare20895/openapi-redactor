@@ -1,0 +1,7 @@
+{"openapi": "3.0.3", "info": {"title": "Orders", "version": "1.0.0"}, "paths": {
+  "/login": {"post": {"requestBody": {"content": {"application/json": {"schema": {"type": "object", "properties": {
+    "email": {"type": "string", "example": "ana@example.com"},
+    "password": {"type": "string", "example": "correct-horse-battery"}
+  }}}}}, "responses": {"200": {"description": "ok"}}}},
+  "/orders": {"get": {"parameters": [{"name": "api_key", "in": "header", "schema": {"type": "string", "default": "sk_live_abc123"}}], "responses": {"200": {"description": "ok"}}}}
+}}

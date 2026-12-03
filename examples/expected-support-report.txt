@@ -1,0 +1,6 @@
+credential in free text: $.info.description (bearer-token)
+credential in free text: $.servers[0].description (url-credentials)
+credential in free text: $.paths./tickets.get.description (assigned-secret)
+credential in free text: $.paths./exports.post.description (aws-access-key)
+0 values redacted
+4 credential-like strings replaced in free text; check the source spec

@@ -1,0 +1,26 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Support API",
+    "version": "1.0.0",
+    "description": "Internal support tooling. For local testing call it with Authorization: Bearer 7f3c9a1e5b2d4f6a8c0e2b4d."
+  },
+  "servers": [{"url": "https://support.example.com", "description": "Staging mirror at https://svc-user:Winter2026!@staging.example.com"}],
+  "paths": {
+    "/tickets": {
+      "get": {
+        "summary": "List tickets",
+        "description": "Pass api_key=ak_51Hx9q2 in the query while the gateway migration is open. The password field is never returned.",
+        "parameters": [{"name": "page", "in": "query", "schema": {"type": "integer", "default": 1}}],
+        "responses": {"200": {"description": "A page of tickets. Token fields are opaque strings."}}
+      }
+    },
+    "/exports": {
+      "post": {
+        "summary": "Start an export",
+        "description": "Uploads to the bucket with key AKIAIOSFODNN7EXAMPLE (rotate before launch).",
+        "responses": {"202": {"description": "Accepted"}}
+      }
+    }
+  }
+}
